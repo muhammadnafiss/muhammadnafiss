@@ -1,7 +1,7 @@
 # Hi, I'm Nafis 👋
 
-🎓 Informatics Engineering Student
-💻 Aspiring Full-Stack Developer
+🎓 Informatics Engineering Student  
+💻 Aspiring Full-Stack Developer  
 🌱 Currently Learning Front-End Development & React
 
 I'm an Informatics Engineering student passionate about web development and software engineering. I'm currently focusing on strengthening my fundamentals in **HTML, CSS, JavaScript, and React** while building practical projects to improve my skills.
@@ -30,53 +30,43 @@ I believe in learning by building, experimenting with new technologies, and cont
 
 ### Currently Learning
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" />
-\</p>
+![HTML, CSS, JavaScript, React](https://skillicons.dev/icons?i=html,css,js,react)
 
 ### Familiar With
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,mysql](https://skillicons.dev/icons?i=php,laravel,mysql)" />
-\</p>
+![PHP, Laravel, MySQL](https://skillicons.dev/icons?i=php,laravel,mysql)
 
 ### Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-\</p>
+![Git, GitHub, VS Code](https://skillicons.dev/icons?i=git,github,vscode)
 
 ---
 
 ## 📌 Featured Projects
 
-### 📝 Personal Notes App
+### ⚙️ Script Manager
 
-A React-based note-taking application built as part of my learning journey with Dicoding.
+A project designed to help organize and manage scripts in one place, making them easier to access, maintain, and manage. This project is part of my journey to improve my programming skills and explore practical software development.
 
-**Tech:** React · JavaScript · CSS
+**Focus:** Script Organization · Management · Software Development
 
 ---
 
 ## 📊 GitHub Stats
 
-\<p align="center">   \<img     src="[https://github-stats-extended.vercel.app/api?username=muhammadnafiss&show_icons=true&theme=transparent&card_width=450](https://github-stats-extended.vercel.app/api?username=muhammadnafiss\&show_icons=true\&theme=transparent\&card_width=450)"     height="180"   />   \<img     src="[https://github-stats-extended.vercel.app/api/top-langs/?username=muhammadnafiss&layout=compact&theme=transparent&card_width=450](https://github-stats-extended.vercel.app/api/top-langs/?username=muhammadnafiss\&layout=compact\&theme=transparent\&card_width=450)"     height="180"   /> \</p>
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=muhammadnafiss&show_icons=true&theme=transparent&card_width=450)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=muhammadnafiss&layout=compact&theme=transparent&card_width=450)
 
 ---
 
 ## 📫 Connect With Me
 
-\<p>
-&#x20; \<a href="[https://www.linkedin.com/in/muhammadnafis23/](https://www.linkedin.com/in/muhammadnafis23/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.instagram.com/muhammad.nafiiss/](https://www.instagram.com/muhammad.nafiiss/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-@muhammad.nafiiss-E4405F?style=flat-square&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-@muhammad.nafiiss-E4405F?style=flat-square\&logo=instagram\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:muhammadnafIs2709\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadnafis23/)
+
+[![Instagram](https://img.shields.io/badge/Instagram-@muhammad.nafiiss-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/muhammad.nafiiss/)
+
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:muhammadnafis2709@gmail.com)
 
 ---
 
